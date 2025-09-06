@@ -1,0 +1,14 @@
+C:\climaTempo\obj\Debug\net8.0\climaTempo.GeneratedMSBuildEditorConfig.editorconfig
+C:\climaTempo\obj\Debug\net8.0\climaTempo.AssemblyInfoInputs.cache
+C:\climaTempo\obj\Debug\net8.0\climaTempo.AssemblyInfo.cs
+C:\climaTempo\obj\Debug\net8.0\climaTempo.csproj.CoreCompileInputs.cache
+C:\climaTempo\bin\Debug\net8.0\climaTempo.exe
+C:\climaTempo\bin\Debug\net8.0\climaTempo.deps.json
+C:\climaTempo\bin\Debug\net8.0\climaTempo.runtimeconfig.json
+C:\climaTempo\bin\Debug\net8.0\climaTempo.dll
+C:\climaTempo\bin\Debug\net8.0\climaTempo.pdb
+C:\climaTempo\obj\Debug\net8.0\climaTempo.dll
+C:\climaTempo\obj\Debug\net8.0\refint\climaTempo.dll
+C:\climaTempo\obj\Debug\net8.0\climaTempo.pdb
+C:\climaTempo\obj\Debug\net8.0\climaTempo.genruntimeconfig.cache
+C:\climaTempo\obj\Debug\net8.0\ref\climaTempo.dll
